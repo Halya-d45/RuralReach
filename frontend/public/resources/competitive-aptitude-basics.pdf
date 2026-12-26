@@ -1,0 +1,88 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 1341 >>
+stream
+BT
+/F2 18 Tf
+50 755 Td
+(Competitive Exams: Quantitative Aptitude Basics) Tj
+/F1 11 Tf
+0 -22 Td
+(RuralReach Exam Prep | SSC, RRB & State Service Exams) Tj
+0 -14 Td
+(---------------------------------------------------------------------------) Tj
+/F2 13 Tf
+0 -26 Td
+(1. Percentages) Tj
+/F1 10.5 Tf
+0 -16 Td
+(- x% = x / 100 | 50% = 1/2, 25% = 1/4, 20% = 1/5, 10% = 1/10) Tj
+0 -16 Td
+(- Percentage change = \(New Value - Old Value\) / Old Value * 100) Tj
+0 -16 Td
+(- Practice: 15% of 400 = \(15 * 400\) / 100 = 60) Tj
+/F2 13 Tf
+0 -26 Td
+(2. Simple & Compound Interest) Tj
+/F1 10.5 Tf
+0 -16 Td
+(- Simple Interest \(SI\) = \(P * R * T\) / 100) Tj
+0 -16 Td
+(- Total Amount = Principal \(P\) + Interest) Tj
+0 -16 Td
+(- Compound Amount \(annual\) = P * \(1 + R/100\)^T) Tj
+/F2 13 Tf
+0 -26 Td
+(3. Speed, Time & Distance) Tj
+/F1 10.5 Tf
+0 -16 Td
+(- Speed = Distance / Time | Distance = Speed * Time) Tj
+0 -16 Td
+(- Convert km/h to m/s: multiply by 5/18) Tj
+0 -16 Td
+(- Convert m/s to km/h: multiply by 18/5) Tj
+/F2 13 Tf
+0 -26 Td
+(4. Work & Ratio Tips) Tj
+/F1 10.5 Tf
+0 -16 Td
+(- If A completes work in n days, 1 day work = 1/n) Tj
+0 -16 Td
+(- Ratio a : b means total parts = a + b) Tj
+0 -16 Td
+(- Always double-check units before final calculation) Tj
+/F1 9 Tf
+0 -30 Td
+(RuralReach Offline Study Sheet - Sample educational material for demo use.) Tj
+ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+1789
+%%EOF

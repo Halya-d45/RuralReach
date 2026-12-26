@@ -1,0 +1,82 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 1314 >>
+stream
+BT
+/F2 18 Tf
+50 755 Td
+(HTML & CSS Starter Notes for Students) Tj
+/F1 11 Tf
+0 -22 Td
+(RuralReach Web Basics | Build Simple, Accessible Pages) Tj
+0 -14 Td
+(---------------------------------------------------------------------------) Tj
+/F2 13 Tf
+0 -26 Td
+(1. Core HTML Tags) Tj
+/F1 10.5 Tf
+0 -16 Td
+(- <h1> to <h6> for page headings \(use one main h1 per page\)) Tj
+0 -16 Td
+(- <p> for paragraphs, <ul> / <ol> / <li> for lists) Tj
+0 -16 Td
+(- <a href="page.html">Link text</a> for navigation links) Tj
+0 -16 Td
+(- <img src="photo.jpg" alt="clear description"> for accessible images) Tj
+/F2 13 Tf
+0 -26 Td
+(2. Essential CSS Properties) Tj
+/F1 10.5 Tf
+0 -16 Td
+(- color: text color | background-color: surface color) Tj
+0 -16 Td
+(- padding: inner spacing | margin: outer spacing) Tj
+0 -16 Td
+(- display: flex and display: grid for clean responsive layouts) Tj
+0 -16 Td
+(- font-size: 16px or higher keeps text comfortable on phones) Tj
+/F2 13 Tf
+0 -26 Td
+(3. Accessibility Checklist) Tj
+/F1 10.5 Tf
+0 -16 Td
+(- Use clear button labels and readable high-contrast colors) Tj
+0 -16 Td
+(- Make touch targets at least 44px tall for mobile screens) Tj
+0 -16 Td
+(- Test your page on both narrow phone screens and laptops) Tj
+/F1 9 Tf
+0 -30 Td
+(RuralReach Offline Study Sheet - Sample educational material for demo use.) Tj
+ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+1762
+%%EOF
